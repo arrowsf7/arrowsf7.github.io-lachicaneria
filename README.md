@@ -8,18 +8,14 @@ cd $HOME\Downloads
 powershell -ExecutionPolicy Bypass -File .\lafoto-elvideo-lachicaneria.ps1
 La opción Bypass permite ejecutar el script solo esta vez. Úsala únicamente con archivos de una
 fuente en la que confíes.
-2. Windows con CMD (sin instalar nada)
-Guarda el .cmd y el .ps1 en la misma carpeta (el .cmd llama al .ps1). Abre CMD y ejecuta:
-cd %USERPROFILE%\Downloads
-lafoto-elvideo-lachicaneria.cmd
-3. Ubuntu, Debian o WSL
+2. Ubuntu, Debian o WSL
 Usa el archivo .sh. Instala el reproductor una sola vez y ejecuta:
 sudo apt update
 sudo apt install ffmpeg
 cd ~/Downloads
 bash lafoto-elvideo-lachicaneria.sh
 En WSL, las descargas de Windows están en /mnt/c/Users/TU_USUARIO/Downloads.
-4. macOS
+3. macOS
 Si ya tienes Homebrew (se instala siguiendo las instrucciones de brew.sh):
 brew install ffmpeg
 cd ~/Downloads
